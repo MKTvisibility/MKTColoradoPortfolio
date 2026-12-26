@@ -13,31 +13,60 @@
 <meta property="og:image" content="https://mktcolorado.com/assets/estes-park.webp">
 <meta name="theme-color" content="#092c40">
 <link rel="icon" href="assets/mkt-visibility-logo.webp" type="image/webp">
-<link rel="stylesheet" href="style.css?v=20261225-portfolio-2">
+<link rel="stylesheet" href="style.css?v=20261225-community-header">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="./" aria-label="MKT Colorado home">MKT Colorado<span class="star" aria-hidden="true">★</span><span class="brand-sub">A project of MKT Visibility</span></a>
-    <nav aria-label="Main navigation"><a href="#network">Our network</a><a href="#services">Services</a><a href="#about">Our story</a><a class="nav-cta" href="#contact">Work with us</a></nav>
+<header class="site-header community-header">
+  <div class="network-topbar">
+    <div class="wrap network-topbar-row">
+      <a href="https://mktvisibility.com/" target="_blank" rel="noopener noreferrer">MKT Visibility</a>
+      <nav class="network-links" aria-label="Colorado community network">
+        <a href="https://lovingcolorado.org/" target="_blank" rel="noopener noreferrer">Explore Colorado</a>
+        <details class="town-switch">
+          <summary>Switch Town <span aria-hidden="true">▾</span></summary>
+          <div class="town-menu">
+            <a href="https://lovinglongmont.com/" target="_blank" rel="noopener noreferrer">Loving Longmont</a>
+            <a href="https://mktvisibility.github.io/LovingDenver/" target="_blank" rel="noopener noreferrer">Loving Denver</a>
+            <a href="https://mktvisibility.github.io/LovingEstesPark/" target="_blank" rel="noopener noreferrer">Loving Estes Park</a>
+            <a href="https://lovingcolorado.org/" target="_blank" rel="noopener noreferrer">Loving Colorado</a>
+          </div>
+        </details>
+      </nav>
+    </div>
   </div>
+  <div class="header-row masthead-row">
+    <a class="brand" href="./" aria-label="MKT Colorado home">MKT Colorado<span class="star" aria-hidden="true">★</span></a>
+    <form class="directory-search" action="https://lovingcolorado.org/search.html" method="get" target="_blank" role="search">
+      <label class="sr-only" for="site-search">Search the Loving Colorado directory</label>
+      <input id="site-search" name="q" type="search" placeholder="Search Loving Colorado" required>
+      <button type="submit">Search</button>
+    </form>
+    <nav class="masthead-utility" aria-label="Quick links">
+      <a href="#about">About</a><a href="#contact">Contact</a><a href="https://www.facebook.com/share/14o86J3YFEB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </nav>
+  </div>
+  <nav class="portfolio-nav" aria-label="Main navigation">
+    <div class="wrap portfolio-nav-row">
+      <a href="./" aria-current="page">Home</a><a href="#network">Our Network</a><a href="#video">Video &amp; Storytelling</a><a href="#services">Services</a><a href="#about">Our Story</a><a class="portfolio-nav-cta" href="#contact">Work With Us</a>
+    </div>
+  </nav>
+  <div class="network-masthead" role="img" aria-label="MKT Colorado: Discover the People Behind the Places — illustrative Colorado makers, markets and Main Street businesses"><span class="masthead-mobile-copy">Discover the People Behind the Places</span></div>
 </header>
 <main id="main">
   <aside class="move-banner" aria-label="Important announcement">
     <div class="wrap move-inner"><span><strong>Looking for our Colorado community directory?</strong> MKT Colorado's statewide guide is now <strong>Loving Colorado.</strong></span><a href="https://lovingcolorado.org/" target="_blank" rel="noopener noreferrer">Visit LovingColorado.org <span aria-hidden="true">↗</span></a></div>
   </aside>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
+  <section class="hero portfolio-intro">
+    <div class="wrap portfolio-intro-grid">
+      <div class="portfolio-intro-copy">
         <p class="eyebrow">Community websites · Creative marketing</p>
-        <h1>Connecting Colorado,<br><em>one community at a time.</em></h1>
+        <h1>Connecting Colorado, <em>one community at a time.</em></h1>
         <p class="intro">We build digital spaces that celebrate the people behind local businesses, bring communities together and help independent entrepreneurs get noticed.</p>
-        <p class="hero-note">MKT Colorado is the showcase for the community initiatives and creative work of MKT Visibility.</p>
-        <div class="actions"><a class="button primary" href="#network">Explore our websites</a><a class="button light-outline" href="#contact">Let's work together</a></div>
       </div>
-      <div class="hero-visual" role="img" aria-label="Illustrative scenes of Colorado local makers, coffee shops, markets and Main Street businesses">
-        <div class="hero-caption">Discover the people behind the places.</div>
+      <div class="portfolio-intro-actions">
+        <p class="hero-note">MKT Colorado is the showcase for the community initiatives and creative work of MKT Visibility.</p>
+        <div class="actions"><a class="button primary" href="#network">Explore our websites</a><a class="button intro-outline" href="#contact">Let's work together</a></div>
       </div>
     </div>
   </section>
@@ -76,7 +105,7 @@
     <div class="wrap">
       <div class="section-heading"><div><p class="eyebrow">What we offer</p><h2>Helping your business tell its story</h2></div><p>Through MKT Visibility, we offer creative and digital marketing support tailored to small businesses, authors, makers and community organizations.</p></div>
       <div class="services-grid">
-        <article class="service spotlight">
+        <article class="service spotlight" id="video">
           <p class="service-label">Video &amp; storytelling</p><h3>Let people see the story behind your business.</h3>
           <p>Promotional videos, business spotlights, owner interviews, short-form social videos, book trailers and creative AI-assisted video projects.</p>
           <p>We can help turn your story into content for your website, social channels and community features.</p>
