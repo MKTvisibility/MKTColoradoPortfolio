@@ -2,7 +2,7 @@
 .author-feature{padding:clamp(18px,3vw,40px) 0;background:white;color:#092c40}
 .author-heading{margin-bottom:10px}
 .author-heading h2::after,.book-title::after{content:"";display:block;width:min(100%,4.15em,13rem);aspect-ratio:240/19;margin:.12em 0 .22em;background:url("assets/section-sweep.svg") center/contain no-repeat;pointer-events:none}
-.author-feature-grid{width:min(1400px,calc(100% - 36px));margin-inline:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(25px,5.9vw,86px);align-items:center;min-height:clamp(620px,57vw,810px);background:white url("assets/author-open-book.webp") center/100% 100% no-repeat;padding:clamp(38px,4.6vw,66px) clamp(72px,10vw,142px) clamp(70px,7.6vw,110px)}
+.author-feature-grid{width:min(1400px,calc(100% - 36px));margin-inline:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(25px,5.9vw,86px);align-items:center;min-height:clamp(620px,57vw,810px);background:white url("assets/author-open-book.webp") center/100% 100% no-repeat;padding:clamp(38px,4.6vw,66px) clamp(72px,10vw,142px) clamp(112px,11.4vw,160px)}
 .author-feature-grid>div,.author-feature-grid>figure{min-width:0;margin:0}
 .author-feature-grid>figure{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .book-title{font:700 clamp(35px,3.8vw,60px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.048em;color:#092c40;max-width:16ch}
@@ -17,7 +17,7 @@
 .author-feature .actions .book-explore:hover{background:#005d65}
 .author-feature .actions .book-discuss{background:#c8101e;color:white}
 .author-feature .actions .book-discuss:hover{background:#a30c18}
-.author-feature video{width:min(100%,clamp(220px,24vw,330px));height:auto;aspect-ratio:9/16;object-fit:contain;display:block;margin:0 auto;background:#031b29;border-radius:8px;box-shadow:0 3px 10px #38281738}
+.author-feature video{width:min(100%,clamp(220px,23vw,315px));height:auto;aspect-ratio:9/16;object-fit:contain;display:block;margin:0 auto;background:#031b29;border-radius:8px;box-shadow:0 3px 10px #38281738}
 .author-feature figcaption{font-size:clamp(12px,1vw,14px);line-height:1.35;max-width:44ch;margin:11px auto 0;color:#233944}
 .author-feature figcaption a{color:#092c40;text-decoration:underline;text-underline-offset:3px}
 .author-feature figcaption small{display:block;margin-top:4px;color:#39505e}
