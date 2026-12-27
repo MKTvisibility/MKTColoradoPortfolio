@@ -15,19 +15,26 @@
 <link rel="icon" href="assets/mkt-visibility-logo.webp" type="image/webp">
 <link rel="stylesheet" href="style.css?v=20261225-loving-colorado-links-sweep">
 <style>
-.author-feature{padding:clamp(36px,5vw,66px) 0;background:linear-gradient(115deg,#072d43,#062f52);color:white}
-.author-feature-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(28px,5vw,72px);align-items:center}
-.author-feature h1{font-size:clamp(40px,5vw,65px);max-width:15ch;line-height:1.08}
-.author-feature h1 em{font-style:normal;color:#a9e2e5}
-.author-feature .eyebrow{color:#d4edf0}
-.author-feature .intro{margin-top:20px;font-size:clamp(17px,1.6vw,20px);color:#e6eff0;max-width:54ch}
-.author-feature .detail{margin-top:15px;color:#d4edf0;max-width:60ch}
-.author-feature .actions{margin-top:24px}
-.author-feature figure{margin:0;text-align:center;min-width:0}
-.author-feature video{width:min(100%,292px);height:auto;aspect-ratio:9/16;display:block;margin:0 auto;background:#031b29;border-radius:7px;box-shadow:0 14px 42px #0005}
-.author-feature figcaption{max-width:38ch;margin:12px auto 0;line-height:1.5;font-size:14px;color:#d4edf0}
-.author-feature figcaption a{color:white;text-decoration:underline;text-underline-offset:3px}
-.author-feature figcaption small{display:block;margin-top:5px;color:#c6d8e1}
+
+/* Author feature: a responsive open hardcover book on a white surface. */
+.author-feature{padding:clamp(20px,3vw,42px) 0 clamp(22px,3vw,40px);background:#fff;color:#092c40}
+.author-feature-grid{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:0;width:min(1320px,calc(100% - 56px));padding:12px 18px 18px;background:repeating-linear-gradient(135deg,#102e46 0 2px,#15384f 2px 3px);border:1px solid #19394b;border-radius:23px 23px 18px 18px;box-shadow:0 8px 14px #10233330,0 22px 34px -18px #10233344,inset 0 0 0 3px #49607266}
+.author-feature-grid::before{content:"";position:absolute;z-index:-1;inset:12px 13px 12px;background:repeating-linear-gradient(0deg,#d0bb93 0 1px,#f5e9d0 1px 3px,#e4d5b7 3px 4px);border:1px solid #b8a17c;border-radius:12px 12px 20px 20px;box-shadow:0 2px 4px #10191c55}
+.author-feature-grid>div,.author-feature-grid>figure{position:relative;min-width:0;margin:0;padding:clamp(26px,3vw,44px) clamp(25px,4.3vw,68px);border:1px solid #e0d0b4;color:#092c40}
+.author-feature-grid>div{display:flex;flex-direction:column;justify-content:center;border-radius:10px 34px 28px 5px / 8px 18px 12px 8px;background:linear-gradient(90deg,#d8c5a6 0%,#f2e7d2 3%,#faf5e8 12%,#fbf7ed 68%,#f4ead6 91%,#d2bb99 99%,#a99578 100%);box-shadow:-3px 1px 0 #e8d7b8,-6px 3px 0 #baa680,-8px 5px 0 #f1e4c8,-11px 7px 0 #a99576,0 6px 0 #d2bf9d,0 9px 0 #e9d9ba}
+.author-feature-grid>figure{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-radius:34px 10px 5px 28px / 18px 8px 8px 12px;background:linear-gradient(90deg,#a99578 0%,#d4bf9d 1%,#f4ead6 9%,#fbf7ed 32%,#faf5e8 88%,#f2e7d2 97%,#d8c5a6 100%);box-shadow:3px 1px 0 #e8d7b8,6px 3px 0 #baa680,8px 5px 0 #f1e4c8,11px 7px 0 #a99576,0 6px 0 #d2bf9d,0 9px 0 #e9d9ba}
+.author-feature h1{font-size:clamp(38px,4.2vw,66px);max-width:16ch;line-height:1.06;letter-spacing:-.045em;color:#092c40}
+.author-feature h1 em{font-style:normal;color:inherit}
+.author-feature .eyebrow{color:#092c40;font-size:12px;letter-spacing:.15em}
+.author-feature .intro{margin-top:20px;font:400 clamp(17px,1.55vw,21px)/1.5 Georgia,'Times New Roman',serif;color:#172c37;max-width:54ch}
+.author-feature .detail{margin-top:16px;font:400 clamp(16px,1.35vw,19px)/1.5 Georgia,'Times New Roman',serif;color:#21353c;max-width:60ch}
+.author-feature .actions{margin-top:26px;gap:12px}
+.author-feature .intro-outline{background:transparent;border-color:#092c40;color:#092c40}
+.author-feature .intro-outline:hover{background:#092c40;color:white}
+.author-feature video{width:min(100%,370px);height:auto;aspect-ratio:9/16;object-fit:contain;display:block;margin:0 auto;background:#031b29;border-radius:7px;box-shadow:0 5px 18px #35281840,0 1px 3px #35281855}
+.author-feature figcaption{max-width:46ch;margin:14px auto 0;line-height:1.45;font-size:14px;color:#21353c}
+.author-feature figcaption a{color:#092c40;text-decoration:underline;text-underline-offset:3px}
+.author-feature figcaption small{display:block;margin-top:5px;color:#39505e}
 .author-options .section-heading,.author-process .section-heading{margin-bottom:27px}
 .author-option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .author-option{border:1px solid var(--line);border-radius:8px;padding:clamp(23px,3.5vw,37px);min-width:0;display:flex;flex-direction:column;align-items:flex-start}
@@ -50,7 +57,7 @@
 .author-explainer{margin-top:10px;color:var(--muted)}
 .portfolio-nav-row{gap:clamp(16px,3vw,43px)}
 .portfolio-nav-row>a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px}
-@media(max-width:760px){.author-feature-grid,.author-option-grid{grid-template-columns:1fr}.author-feature figure{margin-top:7px}.author-feature h1{font-size:40px}.author-feature .intro{font-size:17px}.author-process .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-nav-row{gap:5px 15px}}
+@media(max-width:760px){.author-feature-grid,.author-option-grid{grid-template-columns:1fr}.author-feature-grid{width:calc(100% - 28px);padding:9px 12px 14px;border-radius:14px}.author-feature-grid::before{inset:9px 8px 9px}.author-feature-grid>div,.author-feature-grid>figure{padding:clamp(22px,6vw,40px);border-radius:7px;background:linear-gradient(90deg,#e5d5b9,#fbf7ed 8%,#fbf7ed 92%,#e5d5b9);box-shadow:-3px 2px 0 #cfba97,3px 2px 0 #cfba97,0 5px 0 #ddccac}.author-feature-grid>figure{margin-top:8px}.author-feature h1{font-size:clamp(34px,7vw,48px)}.author-feature .intro{font-size:18px}.author-feature .detail{font-size:17px}.author-process .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-nav-row{gap:5px 15px}}
 @media(max-width:430px){.author-process .steps{grid-template-columns:1fr}.author-feature h1{font-size:36px}.author-option .button{width:100%}}
 </style>
 </head>
@@ -101,7 +108,7 @@
         <p class="intro">Imagine giving readers a chance to see your characters, step into your world and experience a moment from your story before they ever open your book.</p>
         <p class="detail">A cinematic, AI-assisted mini-drama goes beyond a traditional book trailer. It uses selected scenes, character dialogue, narration and visual storytelling to introduce your book in a memorable way without revealing the entire plot.</p>
         <p class="detail">Create your own video or let MKT Visibility help bring your vision to the screen.</p>
-        <div class="actions"><a class="button primary" href="#options">Explore your options</a><a class="button light-outline" href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Discuss your book</a></div>
+        <div class="actions"><a class="button primary" href="#options">Explore your options</a><a class="button intro-outline" href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Discuss your book</a></div>
       </div>
       <figure>
         <video controls playsinline preload="metadata" width="720" height="1280" poster="https://external.cdn.signal.is/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1IjoiaHR0cHM6Ly9zMy5hbWF6b25hd3MuY29tL3NpZ25hbC1wcm9kLTAxL2JvdHMvNmFlZTVlMGJlYjg3Y2ViNzMxMzI0YTdhLzAxYTJhNDI2LTE4ZTktNzFkMS04MjJlLTNhNmM5ZjI5ZjgxNSIsInYiOnRydWV9.ZMfgUU4bM1qS0k7DE089w2vYF0QufeVQYHO--BkB4mU?width=768&amp;format=webp" aria-label="Can Petergren Save the Lost Song? — Eryndor video"><source src="https://d2k000xfhitl0u.cloudfront.net/6aee5e0beb87ceb731324a7a%2Fout_01a2b3e5-ff49-7197-a0ec-553e05ac682f.mp4" type="video/mp4">Your browser does not support embedded video.</video>
