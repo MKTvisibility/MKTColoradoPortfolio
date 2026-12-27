@@ -30,7 +30,21 @@
 .author-service-link{display:inline-block;margin-top:13px;color:#d4edf0;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .author-service-link:hover{color:white}
 @media(max-width:760px){.portfolio-nav-row{gap:5px 15px}}
+/* Compact directory handoff cards, using the original coffee thank-you artwork. */
+.return-network{padding-block:clamp(25px,3.3vw,45px);background:#fff}
+.return-destinations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.return-destination{overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 4px 16px #192d3820;display:flex;flex-direction:column;text-align:center;border:1px solid #edf0f1}
+.return-destination img{display:block;width:100%;aspect-ratio:684/211;object-fit:cover;height:auto}
+.return-content{padding:13px clamp(16px,3vw,40px) 22px;display:flex;flex-direction:column;align-items:stretch;flex:1}
+.return-content h2{font-size:clamp(27px,3.1vw,42px);line-height:1.14;letter-spacing:-.04em}
+.return-content p{margin:8px 0 18px;color:var(--ink);font-size:clamp(16px,1.4vw,19px);line-height:1.4}
+.return-content .button{margin-top:auto;min-height:48px;border-radius:7px;color:#fff;font-size:clamp(15px,1.4vw,18px)}
+.return-longmont{background:#007c85}.return-longmont:hover{background:#00636b}.return-colorado{background:#092638}.return-colorado:hover{background:#15465a}
+@media(min-width:761px){.services-grid .service.spotlight{grid-row:span 3}}
+@media(max-width:760px){.return-destinations{grid-template-columns:1fr;gap:18px}.return-content{padding:12px 18px 20px}}
+
 </style>
+<link rel="stylesheet" href="author-book.css?v=20261227-curved-book">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,12 +74,12 @@
       <button type="submit">Search</button>
     </form>
     <nav class="masthead-utility" aria-label="Quick links">
-      <a href="#about">About</a><a href="#contact">Contact</a><a href="https://www.facebook.com/share/14o86J3YFEB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="#about">About</a><a href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Contact</a><a href="https://www.facebook.com/share/14o86J3YFEB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
     </nav>
   </div>
   <nav class="portfolio-nav" aria-label="Main navigation">
     <div class="wrap portfolio-nav-row">
-      <a href="./" aria-current="page">Home</a><a href="#network">Our Network</a><a href="#video">Video &amp; Storytelling</a><a href="#services">Services</a><a href="author-mini-dramas.html">For Authors</a><a href="#about">Our Story</a><a class="portfolio-nav-cta" href="#contact">Work With Us</a>
+      <a href="./" aria-current="page">Home</a><a href="#network">Our Network</a><a href="#services">Services</a><a href="#authors">For Authors</a><a href="#about">Our Story</a><a href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Contact</a><a class="portfolio-nav-cta" href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Work With Us</a>
     </div>
   </nav>
   <div class="network-masthead" role="img" aria-label="MKT Colorado: Discover the People Behind the Places — illustrative Colorado makers, markets and Main Street businesses"><span class="masthead-mobile-copy">Discover the People Behind the Places</span></div>
@@ -90,43 +104,16 @@
     </div>
   </section>
 
-  <section id="network" class="section network">
-    <div class="wrap">
-      <div class="section-heading network-heading">
-        <div>
-          <p class="eyebrow">Our portfolio</p>
-          <h2>Building a network of local communities</h2>
-          <p class="network-description">Each website gives residents and visitors a place to discover businesses, makers, artists, local events and stories. Together, they’re part of a statewide vision.</p>
-        </div>
-        <div class="portfolio-intro-actions">
-          <p class="hero-note">MKT Colorado is the showcase for the community initiatives and creative work of MKT Visibility.</p>
-          <div class="actions"><a class="button primary" href="#network">Explore our websites</a><a class="button intro-outline" href="#contact">Let's work together</a></div>
-        </div>
-      </div>
-      <article class="featured-project">
-        <div class="feature-brand"><img src="assets/loving-colorado-logo.webp" alt="Loving Colorado.org" width="820" height="344"></div>
-        <div class="feature-info">
-          <p class="eyebrow">Our statewide flagship · New name</p>
-          <h3>Loving Colorado</h3>
-          <p>Formerly MKT Colorado, our statewide directory has a new name that reflects its mission: celebrating Colorado's communities and helping people discover the businesses, makers, places and stories that make them special.</p>
-          <p>Explore communities across the state, find local businesses and share your own story. Free business listings remain at the heart of the project.</p>
-          <div class="actions"><a class="button primary" href="https://lovingcolorado.org/" target="_blank" rel="noopener noreferrer">Visit Loving Colorado <span aria-hidden="true">↗</span></a><a class="text-link" href="https://lovingcolorado.org/contact.html#claim-listing" target="_blank" rel="noopener noreferrer">Request a free listing <span aria-hidden="true">↗</span></a></div>
-        </div>
+  <section id="network" class="section network return-network" aria-label="Return to our community websites">
+    <div class="wrap return-destinations">
+      <article class="return-destination">
+        <img src="assets/return-loving-longmont.webp" width="684" height="211" alt="Illustrative Colorado downtown streetscape" loading="lazy">
+        <div class="return-content"><h2>Loving Longmont</h2><p>Explore local businesses, events, and community stories.</p><a class="button return-longmont" href="https://lovinglongmont.com/" target="_blank" rel="noopener noreferrer">Return to Loving Longmont</a></div>
       </article>
-      <div class="project-grid">
-        <article class="project">
-          <img src="assets/longmont.webp" width="2172" height="724" alt="Illustrated community parade in downtown Longmont" loading="lazy">
-          <div class="project-body"><h3>Loving Longmont</h3><p>A local community guide connecting neighbors with independent businesses, makers, events and the stories behind them.</p><a class="text-link" href="https://lovinglongmont.com/" target="_blank" rel="noopener noreferrer">Explore Loving Longmont <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article class="project">
-          <img src="assets/denver.webp" width="2172" height="724" alt="Illustrative Denver makers, coffee, markets and neighborhood shops" loading="lazy">
-          <div class="project-body"><h3>Loving Denver</h3><p>Discover Denver's creative community, distinctive small businesses, independent shops and neighborhood experiences.</p><a class="text-link" href="https://mktvisibility.github.io/LovingDenver/" target="_blank" rel="noopener noreferrer">Explore Loving Denver <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article class="project">
-          <img src="assets/estes-park.webp" width="2172" height="724" alt="Illustrative Estes Park makers, bookshops, sweets and mountain-town streets" loading="lazy">
-          <div class="project-body"><h3>Loving Estes Park</h3><p>A guide to the independent shops, artists, local experiences and small businesses that give this mountain town its character.</p><a class="text-link" href="https://mktvisibility.github.io/LovingEstesPark/" target="_blank" rel="noopener noreferrer">Explore Loving Estes Park <span aria-hidden="true">↗</span></a></div>
-        </article>
-      </div>
+      <article class="return-destination">
+        <img src="assets/return-loving-colorado.webp" width="684" height="211" alt="Illustrative Colorado mountain and town landscape" loading="lazy">
+        <div class="return-content"><h2>Loving Colorado</h2><p>Discover Colorado’s towns, makers, and local businesses.</p><a class="button return-colorado" href="https://lovingcolorado.org/" target="_blank" rel="noopener noreferrer">Return to Loving Colorado</a></div>
+      </article>
     </div>
   </section>
 
@@ -139,7 +126,7 @@
           <p>Promotional videos, business spotlights, owner interviews, short-form social videos, book trailers and creative AI-assisted video projects.</p>
           <p>We can help turn your story into content for your website, social channels and community features.</p>
           <a class="button primary" href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Discuss a video project <span aria-hidden="true">↗</span></a>
-          <a class="author-service-link" href="author-mini-dramas.html">For authors: bring your book to life</a>
+          <a class="author-service-link" href="#authors">For authors: bring your book to life</a>
         </article>
         <article class="service"><h3>Photography &amp; content creation</h3><p>Brand imagery, business and product photography, written features, social graphics and creative campaign content.</p></article>
         <article class="service"><h3>Website design &amp; support</h3><p>Community sites, business websites, redesigns, updates and practical improvements that help customers find what they need.</p></article>
@@ -151,6 +138,70 @@
       <div class="service-footer"><p>Free directory listings are separate from optional paid services. Projects are discussed and quoted based on scope.</p><a class="text-link" href="https://mktvisibility.com/" target="_blank" rel="noopener noreferrer">Explore MKT Visibility services <span aria-hidden="true">↗</span></a></div>
     </div>
   </section>
+  <section id="authors" class="author-feature" aria-labelledby="authors-title">
+    <div class="wrap author-heading"><h2 id="authors-title">For Authors</h2></div>
+    <div class="wrap author-feature-grid">
+      <div>
+        <p class="eyebrow">Creative marketing for authors</p>
+        <h3 class="book-title" id="book-heading">Bring your book <em>to life.</em></h3>
+        <p class="intro">Imagine giving readers a chance to see your characters, step into your world and experience a moment from your story before they ever open your book.</p>
+        <p class="detail">A cinematic, AI-assisted mini-drama goes beyond a traditional book trailer. It uses selected scenes, character dialogue, narration and visual storytelling to introduce your book in a memorable way without revealing the entire plot.</p>
+        <p class="detail">Create your own video or let MKT Visibility help bring your vision to the screen.</p>
+        <div class="actions"><a class="button book-explore" href="#options" id="open-author-options">Explore your options</a><a class="button book-discuss" href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Discuss your book</a></div>
+      </div>
+      <figure>
+        <video controls playsinline preload="metadata" width="720" height="1280" poster="https://external.cdn.signal.is/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1IjoiaHR0cHM6Ly9zMy5hbWF6b25hd3MuY29tL3NpZ25hbC1wcm9kLTAxL2JvdHMvNmFlZTVlMGJlYjg3Y2ViNzMxMzI0YTdhLzAxYTJhNDI2LTE4ZTktNzFkMS04MjJlLTNhNmM5ZjI5ZjgxNSIsInYiOnRydWV9.ZMfgUU4bM1qS0k7DE089w2vYF0QufeVQYHO--BkB4mU?width=768&amp;format=webp" aria-label="Can Petergren Save the Lost Song? — Eryndor video"><source src="https://d2k000xfhitl0u.cloudfront.net/6aee5e0beb87ceb731324a7a%2Fout_01a2b3e5-ff49-7197-a0ec-553e05ac682f.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+        <figcaption><strong>Featured mini-drama: <em>Eryndor: The Lost Song</em></strong><br>Based on the novel by <a href="https://lovingcolorado.org/profile-durango-j-w-belmont.html" target="_blank" rel="noopener noreferrer">J. W. Belmont</a>, a Colorado fantasy author. <small>Intended for adult audiences.</small></figcaption>
+      </figure>
+    </div>
+  </section>
+  <details class="author-more" id="author-options"><summary>Mini-drama options and pricing</summary>
+  <section id="options" class="section author-options">
+    <div class="wrap">
+      <div class="section-heading"><div><h2>Two ways to create your mini-drama</h2></div><p>Design a teaser for your book launch, website, social media or author profile.</p></div>
+      <div class="author-option-grid">
+        <article class="author-option">
+          <h3>Create it yourself</h3>
+          <p>Want to learn how to turn your own writing into a mini-drama? Take the creative lead and use AI-assisted video tools to tell your story.</p>
+          <ul>
+            <li>Plan a short, spoiler-free adaptation.</li>
+            <li>Develop your characters, dialogue and visual direction.</li>
+            <li>Generate scenes, refine the results and assemble your video.</li>
+          </ul>
+          <p>Optional personalized AI coaching is available if you would like help getting started.</p>
+          <a class="button intro-outline" href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Ask about coaching</a>
+        </article>
+        <article class="author-option featured">
+          <h3>Let us create it for you</h3>
+          <div class="price"><span>Starting at</span> $580</div>
+          <p>Work with MKT Visibility to adapt your selected scenes into a custom promotional mini-drama.</p>
+          <ul>
+            <li>Story and script development</li>
+            <li>Character and scene planning</li>
+            <li>AI-assisted video generation, narration and dialogue</li>
+            <li>Editing, review and agreed revisions</li>
+          </ul>
+          <p>We'll provide an estimate before production. Length, complexity and any separately agreed third-party production costs affect the total quote.</p>
+          <a class="button primary" href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Request a project estimate</a>
+        </article>
+      </div>
+      <p class="author-timeline"><strong>Production timeline: up to three weeks for a standard mini-drama</strong> once the project scope and source materials are approved. More complex projects may require additional time, which we'll discuss before beginning.</p>
+    </div>
+  </section>
+  <section class="section author-process">
+    <div class="wrap">
+      <div class="section-heading"><div><h2>From page to screen</h2></div><p>You remain the creative voice behind your story.</p></div>
+      <ol class="steps">
+        <li><h3>Share your book</h3><p>Tell us about the story, your audience and the scenes you'd like readers to experience.</p></li>
+        <li><h3>Plan the adaptation</h3><p>We discuss the concept, proposed length, characters, style and project estimate.</p></li>
+        <li><h3>Build the scenes</h3><p>We develop the script, generate the visuals and assemble the dialogue, narration and edit.</p></li>
+        <li><h3>Review the video</h3><p>You review the production before finalizing the promotional video within the agreed project scope.</p></li>
+      </ol>
+      <p class="note">AI-assisted production is iterative, and character consistency, action and complex scenes may require additional work. Authors must have permission to use any supplied material. A free author or business listing through our community network is separate from this optional paid service.</p>
+    </div>
+  </section>
+  </details>
+  <script>document.getElementById('open-author-options').addEventListener('click',function(){document.getElementById('author-options').open=true;});</script>
   <section id="about" class="section about">
     <div class="wrap about-grid">
       <div><p class="eyebrow">Our story</p><h2>A statewide vision, built locally.</h2></div>
@@ -167,7 +218,7 @@
 <footer class="footer">
   <div class="wrap footer-row">
     <div><a class="brand footer-brand" href="./">MKT Colorado<span class="star" aria-hidden="true">★</span></a><p>Community networking &amp; creative marketing by <a href="https://mktvisibility.com/" target="_blank" rel="noopener noreferrer">MKT Visibility</a>.</p></div>
-    <nav aria-label="Footer navigation"><a href="#network">Our network</a><a href="#services">Services</a><a href="author-mini-dramas.html">For Authors</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer navigation"><a href="#network">Our network</a><a href="#services">Services</a><a href="#authors">For Authors</a><a href="https://mktvisibility.com/contact.html#contact-form" target="_blank" rel="noopener noreferrer">Contact</a></nav>
   </div>
   <div class="wrap copyright">© 2026 MKT Colorado · Powered by MKT Visibility</div>
 </footer>
